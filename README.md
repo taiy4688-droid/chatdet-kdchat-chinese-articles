@@ -1,2 +1,10 @@
-# chatdet-kdchat-chinese-articles
-ChatDet 在线客服系统 &amp; 口袋翻译 KdChat 中文软文系列：出海客服、多平台聊天翻译、AI 客服机器人与 SCRM 客户管理
+# ChatDet & KdChat 中文软文系列
+
+面向跨境电商、独立站、外贸工厂和出海客服团队的中文软文合集，围绕多平台客服、AI 客服机器人、聊天翻译与 SCRM 客户管理。
+
+- [文章目录](index.md)
+- 系列总览页：https://telegra.ph/ChatDet--KdChat-中文软文系列出海客服与聊天翻译-12-17
+- ChatDet 在线客服系统：https://www.chatdet.com/
+- 口袋翻译 KdChat：https://www.kdchat.top/
+
+联系邮箱：shandian16555@gmail.com
