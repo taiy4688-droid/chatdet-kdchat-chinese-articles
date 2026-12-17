@@ -20,6 +20,7 @@
 - BrewPage 系列总览页（30 天有效）：https://brewpage.app/public/o87b8xS6jn
 - Bear Blog 首页：https://chatdet-kdchat.bearblog.dev/
 - Bear Blog 文章列表：https://chatdet-kdchat.bearblog.dev/blog/
+- Marked Share 系列总览：https://markedb.in/tcmq4
 
 ## Rentry 文章镜像
 
@@ -42,6 +43,17 @@
 6. https://chatdet-kdchat.bearblog.dev/chatdet-kdchat-006/
 7. https://chatdet-kdchat.bearblog.dev/chatdet-kdchat-007/
 8. https://chatdet-kdchat.bearblog.dev/chatdet-kdchat-008/
+
+## Marked Share 文章镜像
+
+1. https://markedb.in/oxir7
+2. https://markedb.in/1ekia
+3. https://markedb.in/so32j
+4. https://markedb.in/l7oit
+5. https://markedb.in/gk5kw
+6. https://markedb.in/x6aol
+7. https://markedb.in/gvp3n
+8. https://markedb.in/r1q5q
 
 ## 产品官网
 
