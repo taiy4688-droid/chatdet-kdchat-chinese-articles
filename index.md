@@ -18,6 +18,8 @@
 - Telegra.ph 系列总览页：https://telegra.ph/ChatDet--KdChat-中文软文系列出海客服与聊天翻译-12-17
 - Rentry 系列总览页：https://rentry.co/chatdet-kdchat
 - BrewPage 系列总览页（30 天有效）：https://brewpage.app/public/o87b8xS6jn
+- Bear Blog 首页：https://chatdet-kdchat.bearblog.dev/
+- Bear Blog 文章列表：https://chatdet-kdchat.bearblog.dev/blog/
 
 ## Rentry 文章镜像
 
@@ -29,6 +31,17 @@
 6. https://rentry.co/chatdet-kdchat-006
 7. https://rentry.co/chatdet-kdchat-007
 8. https://rentry.co/chatdet-kdchat-008
+
+## Bear Blog 文章镜像
+
+1. https://chatdet-kdchat.bearblog.dev/chatdet-kdchat-01/
+2. https://chatdet-kdchat.bearblog.dev/chatdet-kdchat-002/
+3. https://chatdet-kdchat.bearblog.dev/chatdet-kdchat-003/
+4. https://chatdet-kdchat.bearblog.dev/chatdet-kdchat-004/
+5. https://chatdet-kdchat.bearblog.dev/chatdet-kdchat-005/
+6. https://chatdet-kdchat.bearblog.dev/chatdet-kdchat-006/
+7. https://chatdet-kdchat.bearblog.dev/chatdet-kdchat-007/
+8. https://chatdet-kdchat.bearblog.dev/chatdet-kdchat-008/
 
 ## 产品官网
 
