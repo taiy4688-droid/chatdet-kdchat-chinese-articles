@@ -6,6 +6,8 @@
 - Telegra.ph 系列总览页：https://telegra.ph/ChatDet--KdChat-中文软文系列出海客服与聊天翻译-12-17
 - Rentry 系列总览页：https://rentry.co/chatdet-kdchat
 - BrewPage 系列总览页：https://brewpage.app/public/o87b8xS6jn
+- Bear Blog 博客：https://chatdet-kdchat.bearblog.dev/
+- Bear Blog 文章列表：https://chatdet-kdchat.bearblog.dev/blog/
 - ChatDet 在线客服系统：https://www.chatdet.com/
 - 口袋翻译 KdChat：https://www.kdchat.top/
 
