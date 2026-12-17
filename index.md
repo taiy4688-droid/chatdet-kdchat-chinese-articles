@@ -21,6 +21,7 @@
 - Bear Blog 首页：https://chatdet-kdchat.bearblog.dev/
 - Bear Blog 文章列表：https://chatdet-kdchat.bearblog.dev/blog/
 - Marked Share 系列总览：https://markedb.in/tcmq4
+- JotBird 系列总览（30 天有效、未收录）：https://share.jotbird.com/minty-soaring-thrasher
 
 ## Rentry 文章镜像
 
