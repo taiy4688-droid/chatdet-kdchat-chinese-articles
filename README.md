@@ -5,10 +5,11 @@
 - [文章目录](index.md)
 - Telegra.ph 系列总览页：https://telegra.ph/ChatDet--KdChat-中文软文系列出海客服与聊天翻译-12-17
 - Rentry 系列总览页：https://rentry.co/chatdet-kdchat
-- BrewPage 系列总览页：https://brewpage.app/public/o87b8xS6jn
+- BrewPage 系列总览页（30 天有效）：https://brewpage.app/public/o87b8xS6jn
 - Bear Blog 博客：https://chatdet-kdchat.bearblog.dev/
 - Bear Blog 文章列表：https://chatdet-kdchat.bearblog.dev/blog/
 - Marked Share 系列总览：https://markedb.in/tcmq4
+- JotBird 系列总览（30 天有效、未收录）：https://share.jotbird.com/minty-soaring-thrasher
 - ChatDet 在线客服系统：https://www.chatdet.com/
 - 口袋翻译 KdChat：https://www.kdchat.top/
 
