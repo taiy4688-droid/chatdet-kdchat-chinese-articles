@@ -2,6 +2,7 @@
 
 面向跨境电商、独立站、外贸工厂和出海客服团队的中文软文合集，围绕多平台客服、AI 客服机器人、聊天翻译与 SCRM 客户管理。
 
+- **[GitHub Pages 独立站（可被搜索引擎收录）](https://taiy4688-droid.github.io/)**
 - [文章目录](index.md)
 - Telegra.ph 系列总览页：https://telegra.ph/ChatDet--KdChat-中文软文系列出海客服与聊天翻译-12-17
 - Rentry 系列总览页：https://rentry.co/chatdet-kdchat
