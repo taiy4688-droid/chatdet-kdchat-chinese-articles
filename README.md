@@ -8,6 +8,7 @@
 - BrewPage 系列总览页：https://brewpage.app/public/o87b8xS6jn
 - Bear Blog 博客：https://chatdet-kdchat.bearblog.dev/
 - Bear Blog 文章列表：https://chatdet-kdchat.bearblog.dev/blog/
+- Marked Share 系列总览：https://markedb.in/tcmq4
 - ChatDet 在线客服系统：https://www.chatdet.com/
 - 口袋翻译 KdChat：https://www.kdchat.top/
 
