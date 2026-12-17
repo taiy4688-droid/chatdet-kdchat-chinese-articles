@@ -13,7 +13,22 @@
 7. [从“能聊”到“能成交”：跨境客服的 SCRM 客户跟进怎么做？](https://telegra.ph/从能聊到能成交跨境客服的-SCRM-客户跟进怎么做-12-17)
 8. [在线客服系统选型清单：中小企业最容易被忽略的 9 个细节](https://telegra.ph/在线客服系统选型清单中小企业最容易被忽略的-9-个细节-12-17)
 
-系列总览页：https://telegra.ph/ChatDet--KdChat-中文软文系列出海客服与聊天翻译-12-17
+## 多平台阅读入口
+
+- Telegra.ph 系列总览页：https://telegra.ph/ChatDet--KdChat-中文软文系列出海客服与聊天翻译-12-17
+- Rentry 系列总览页：https://rentry.co/chatdet-kdchat
+- BrewPage 系列总览页（30 天有效）：https://brewpage.app/public/o87b8xS6jn
+
+## Rentry 文章镜像
+
+1. https://rentry.co/chatdet-kdchat-01
+2. https://rentry.co/chatdet-kdchat-002
+3. https://rentry.co/chatdet-kdchat-003
+4. https://rentry.co/chatdet-kdchat-004
+5. https://rentry.co/chatdet-kdchat-005
+6. https://rentry.co/chatdet-kdchat-006
+7. https://rentry.co/chatdet-kdchat-007
+8. https://rentry.co/chatdet-kdchat-008
 
 ## 产品官网
 
